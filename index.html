@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Arrays Assignment</title>
+</head>
+
+<body>
+
+    <center>
+
+        <h1>JavaScript Arrays Assignment</h1>
+
+    </center>
+
+    <hr>
+
+    <h2>Question 1</h2>
+    <div id="q1"></div>
+
+    <hr>
+
+    <h2>Question 2</h2>
+    <div id="q2"></div>
+
+    <hr>
+
+    <h2>Question 3</h2>
+    <div id="q3"></div>
+
+    <hr>
+
+    <h2>Question 4</h2>
+    <div id="q4"></div>
+
+    <hr>
+
+    <h2>Question 5</h2>
+    <div id="q5"></div>
+
+    <hr>
+
+    <h2>Question 6</h2>
+    <div id="q6"></div>
+
+    <hr>
+
+    <h2>Question 7</h2>
+    <div id="q7"></div>
+
+    <hr>
+
+    <h2>Question 8</h2>
+    <div id="q8"></div>
+
+    <hr>
+
+    <h2>Question 9</h2>
+    <div id="q9"></div>
+
+    <hr>
+
+    <h2>Question 10</h2>
+    <div id="q10"></div>
+
+    <hr>
+
+    <h2>Bonus Challenge</h2>
+    <div id="bonus"></div>
+
+    <script>
+
+        // ==========================
+        // Question 1
+        // ==========================
+
+        let cities = ["Karachi", "Lahore", "Islamabad", "Peshawar", "Quetta"]
+
+        cities.push("Multan")
+        cities.push("Hyderabad")
+
+        let q1 = document.getElementById("q1")
+
+        for (let i = 0; i < cities.length; i++) {
+
+            q1.innerHTML += "<p>" + cities[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 2
+        // ==========================
+
+        let foods = ["Biryani", "Pizza", "Burger", "Pasta", "Fries", "Shawarma"]
+
+        foods.pop()
+
+        let q2 = document.getElementById("q2")
+
+        for (let i = 0; i < foods.length; i++) {
+
+            q2.innerHTML += "<p>" + foods[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 3
+        // ==========================
+
+        let colors = ["Red", "Blue", "Green", "Yellow", "Black"]
+
+        colors.shift()
+
+        let q3 = document.getElementById("q3")
+
+        for (let i = 0; i < colors.length; i++) {
+
+            q3.innerHTML += "<p>" + colors[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 4
+        // ==========================
+
+        let languages = ["JavaScript", "Python", "Java", "C++", "PHP"]
+
+        languages.unshift("HTML")
+        languages.unshift("CSS")
+
+        let q4 = document.getElementById("q4")
+
+        for (let i = 0; i < languages.length; i++) {
+
+            q4.innerHTML += "<p>" + languages[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 5
+        // ==========================
+
+        let fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes", "Peach", "Cherry", "Kiwi"]
+
+        let copiedFruits = fruits.slice(2, 6)
+
+        let q5 = document.getElementById("q5")
+
+        q5.innerHTML += "<h3>Original Array</h3>"
+
+        for (let i = 0; i < fruits.length; i++) {
+
+            q5.innerHTML += "<p>" + fruits[i] + "</p>"
+
+        }
+
+        q5.innerHTML += "<h3>Copied Array</h3>"
+
+        for (let i = 0; i < copiedFruits.length; i++) {
+
+            q5.innerHTML += "<p>" + copiedFruits[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 6
+        // ==========================
+
+        let animals = ["Cat", "Dog", "Cow", "Goat", "Horse", "Elephant", "Monkey"]
+
+        animals.splice(2, 0, "Lion", "Tiger")
+
+        let q6 = document.getElementById("q6")
+
+        for (let i = 0; i < animals.length; i++) {
+
+            q6.innerHTML += "<p>" + animals[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 7
+        // ==========================
+
+        let cars = ["Toyota", "Honda", "BMW", "Audi", "Kia", "Suzuki"]
+
+        cars.splice(2, 2)
+
+        let q7 = document.getElementById("q7")
+
+        for (let i = 0; i < cars.length; i++) {
+
+            q7.innerHTML += "<p>" + cars[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 8
+        // ==========================
+
+        let subjects = ["Math", "English", "Science", "Urdu", "Physics", "Chemistry"]
+
+        subjects.splice(1, 1, "Computer Science")
+
+        let q8 = document.getElementById("q8")
+
+        for (let i = 0; i < subjects.length; i++) {
+
+            q8.innerHTML += "<p>" + subjects[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 9
+        // ==========================
+
+        let students = ["Ali", "Usman", "Bilal", "Hamza", "Ayan", "Zain", "Saad", "Taha", "Huzaifa", "Umer"]
+
+        students.push("Zohaib")
+        students.push("Hassan")
+
+        students.shift()
+
+        students.unshift("Ahmed")
+
+        students.pop()
+
+        let q9 = document.getElementById("q9")
+
+        for (let i = 0; i < students.length; i++) {
+
+            q9.innerHTML += "<p>" + students[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Question 10
+        // ==========================
+
+        let mobiles = ["Samsung", "Vivo", "Oppo", "Realme", "Infinix", "Tecno", "Xiaomi", "Google"]
+
+        mobiles.push("OnePlus")
+
+        mobiles.shift()
+
+        mobiles.unshift("Apple")
+
+        let copiedMobiles = mobiles.slice(mobiles.length - 4)
+
+        mobiles.splice(3, 0, "Nothing")
+
+        let q10 = document.getElementById("q10")
+
+        q10.innerHTML += "<h3>Updated Array</h3>"
+
+        for (let i = 0; i < mobiles.length; i++) {
+
+            q10.innerHTML += "<p>" + mobiles[i] + "</p>"
+
+        }
+
+        q10.innerHTML += "<h3>Copied Array</h3>"
+
+        for (let i = 0; i < copiedMobiles.length; i++) {
+
+            q10.innerHTML += "<p>" + copiedMobiles[i] + "</p>"
+
+        }
+
+
+
+        // ==========================
+        // Bonus Challenge
+        // ==========================
+
+        let numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+        numbers.push(100)
+        numbers.push(200)
+
+        numbers.shift()
+
+        numbers.unshift(0)
+
+        let copiedNumbers = numbers.slice(3, 8)
+
+        numbers.splice(3, 1, 999)
+
+        let bonus = document.getElementById("bonus")
+
+        bonus.innerHTML += "<h3>Final Array</h3>"
+
+        for (let i = 0; i < numbers.length; i++) {
+
+            bonus.innerHTML += "<p>" + numbers[i] + "</p>"
+
+        }
+
+        bonus.innerHTML += "<h3>Copied Array</h3>"
+
+        for (let i = 0; i < copiedNumbers.length; i++) {
+
+            bonus.innerHTML += "<p>" + copiedNumbers[i] + "</p>"
+
+        }
+
+    </script>
+
+</body>
+
+</html>
